@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Pribadi Saya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Selamat Datang di Portofolio Saya</h1>
+        <p>Halo! Saya adalah seorang kreator yang sedang membangun jejak digital.</p>
+    </header>
+
+    <section id="about">
+        <h2>Tentang Saya</h2>
+        <p>Ini adalah ruang pribadi saya untuk berbagi ide, proyek, dan hobi.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Milik Saya Pribadi. Semua Hak Dilindungi.</p>
+    </footer>
+</body>
+</html>
